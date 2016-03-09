@@ -1,6 +1,6 @@
 ## Protokół założycielski grupy projektowej.
 
-  Dnia 29 lutego w Koszalinie nastąpiło utworzenie grupy projektowej realizującej aplikacje generującą listę książek na podstawie wybranych przez użytkownika pytań. Protokół założycielski dotyczy projektu  prowadzonego przez doktora Walerego Susłowa. Skład grupy jest następujący:
+  Dnia 17 lutego w Koszalinie nastąpiło utworzenie grupy projektowej realizującej aplikacje generującą listę polecanych książek. Protokół założycielski dotyczy projektu prowadzonego przez doktora Walerego Susłowa. Skład grupy jest następujący:
 
   1. **Patryk Hirsekorn** – przewodniczący grupy projektowej.
 
@@ -13,9 +13,9 @@
 
   A. Grupa projektowa zostaje utworzona 17 lutego 2016 roku.
 
-  B. Celem powołania grupy projektowej jest zrealizowanie aplikacji o nazwie „Aplikacja generująca listę książek”, która pomaga użytkownikowi wybrać książkę.
+  B. Celem powołania grupy projektowej jest zrealizowanie aplikacji o nazwie „Book's lists”, która pomaga użytkownikowi wybrać książkę.
 
-  C. Zleceniodawcą jest …
+  C. Zleceniodawcą jest dr inż. Walery Susłow
 
   D. Członkowie zobowiązują się do obecności na wszystkich  projektowych odbywających się co tydzień w środę o godzinie 10.15.
 
