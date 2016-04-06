@@ -1,13 +1,16 @@
 ## Protokół założycielski grupy projektowej.
 
-  Dnia 17 lutego w Koszalinie nastąpiło utworzenie grupy projektowej realizującej aplikacje generującą listę polecanych książek. Protokół założycielski dotyczy projektu prowadzonego przez doktora Walerego Susłowa. Skład grupy jest następujący:
+  Dnia 17 lutego w Koszalinie nastąpiło utworzenie grupy projektowej realizującej aplikacje generującą listę polecanych książek. Protokół założycielski dotyczy projektu prowadzonego przez doktora Marka Popławskiego. Skład grupy jest następujący:
 
   1. **Patryk Hirsekorn** – przewodniczący grupy projektowej.
 
-  2. **Patryk Zawiślak** – programista odpowiedzialny za interfejs.
+  2. **Borys Kuc** – zastępca przewodniczącego.
 
   3. **Patryk Janiuk** – koder grupy.
   4. **Piotr Mrówczyński** – koder grupy.
+
+  5. **Patryk Zawiślak** – programista odpowiedzialny za interfejs.
+  6. **Jakub Sobierski** – koder grupy.
 
   Na spotkaniu ustalono następujące postanowienia:
 
@@ -15,7 +18,7 @@
 
   B. Celem powołania grupy projektowej jest zrealizowanie aplikacji o nazwie „Book's lists”, która pomaga użytkownikowi wybrać książkę.
 
-  C. Zleceniodawcą jest dr inż. Walery Susłow
+  C. Zleceniodawcą jest dr inż. Marek Popławski
 
   D. Członkowie zobowiązują się do obecności na wszystkich  projektowych odbywających się co tydzień w środę o godzinie 10.15.
 
