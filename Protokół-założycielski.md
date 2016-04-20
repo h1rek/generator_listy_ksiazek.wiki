@@ -38,8 +38,6 @@
 
   L. Decyzje o ocenie końcowej każdego członka grupy ustala kierownik grupy. Poprzez głosowanie odbywa się jedynie zmiana przydzielonych przez kierownika grupy zadań.
 
-  M. W przypadku niezadowolenia z kierownika projektu członkowie zespołu mają prawo zgłosić zażalenie na e-mail kierownika projektu. Zastąpienie go bądź zwolnienie nie jest możliwe ani poprzez głosowanie, ani poprzez jednoznaczny werdykt. 
+  M. Rozwiązanie grupy projektowej nastąpi wraz z ukończeniem semestru letniego 2015/2016.
 
-  N. Rozwiązanie grupy projektowej nastąpi wraz z ukończeniem semestru letniego 2015/2016.
-
-  O. Dołączając do grupy, członkowie zobowiązują się do przestrzegania wyżej wymienionych postanowień. 
+  N. Dołączając do grupy, członkowie zobowiązują się do przestrzegania wyżej wymienionych postanowień. 
